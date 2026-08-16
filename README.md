@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi 👋, I'm Vaishnavi Varma
 
-<!--
-**vaishnavi-varma09/vaishnavi-varma09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BCA Student** | 💻 **Aspiring Frontend Developer**
 
-Here are some ideas to get you started:
+Hello! I'm Vaishnavi, a BCA student passionate about technology and web development.  
+I enjoy learning new skills, exploring technology, and building creative digital projects. 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- HTML
+- CSS
+- JavaScript
+- MS Excel
+- Microsoft PowerPoint
+- Git & GitHub
+
+### 🌱 Currently Learning
+- Web Development
+- Git & GitHub
+- Freelancing
+
+### 🎯 My Goal
+To become a skilled developer and create useful real-world projects.
